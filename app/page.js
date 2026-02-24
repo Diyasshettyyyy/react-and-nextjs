@@ -1,3 +1,23 @@
+// import Image from "next/image"
+// import img from './next.jpg'
+// import Link from "next/link"
+
+// export function UserData({name , role}){
+//   return(
+//     <div>
+//       <h3>{name}</h3>
+//       <h2>{role}</h2>
+//     </div>
+//   )
+// }
+// export default function page() {
+//   return (
+//     <div >
+//       <UserData name="diya" role="student"/>
+//     </div>
+//   )
+// }
+
 import "./page.css";
 
 export default function Page() {
